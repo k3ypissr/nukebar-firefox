@@ -1,6 +1,6 @@
 # K3ypissr NukeBar — Firefox
 
-K3ypissr NukeBar 3.0.0 — the classic HackBar rebuilt for current Firefox, merging HackBar v2.9 + Mod payloads with header replay, decoder, Admin Finder, Reverse IP and network viewer.
+K3ypissr NukeBar 3.0.0 — the classic HackBar Mod by 3xp10reX rebuilt for current Firefox, merging HackBar v2.9 + Mod payloads with header replay, decoder, Admin Finder, Reverse IP and network viewer.
 
 > Offensive security material. Use only against systems you own or have explicit permission to test.
 

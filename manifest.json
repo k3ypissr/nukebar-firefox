@@ -3,7 +3,7 @@
   "name": "K3ypissr NukeBar",
   "short_name": "NukeBar",
   "version": "3.0.0",
-  "description": "K3ypissr NukeBar: the classic k3ypissr HackBar rebuilt for current browsers, merging HackBar v2.9 + Mod payloads with header replay, decoder, Admin Finder, Reverse IP and network viewer.",
+  "description": "K3ypissr NukeBar: the classic HackBar Mod by 3xp10reX rebuilt for current browsers, merging HackBar v2.9 + Mod payloads with header replay, decoder, Admin Finder, Reverse IP and network viewer.",
   "author": "K3ypissr NukeBar contributors",
   "browser_specific_settings": {
     "gecko": {

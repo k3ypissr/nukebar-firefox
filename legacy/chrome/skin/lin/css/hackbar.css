@@ -310,8 +310,8 @@ toolbarbutton.tamperdata { list-style-image: url("chrome://hackbar/skin/tamper.i
   margin-right:3px;
   margin-top:2px;
 }
-/* ==== k3ypissr classic white overrides (appended by build-legacy) ==== */
-/* HackBar Mod Combined - classic k3ypissr flat white skin.
+/* ==== classic white overrides (appended by build-legacy) ==== */
+/* HackBar Mod Combined - classic flat white skin.
  * Flat white chrome, square bevels, Tahoma 11px. No gradients, no rounding.
  *
  * This block MUST be appended after the v2.9 rules (tools/build-legacy.mjs does

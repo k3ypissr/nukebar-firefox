@@ -243,7 +243,7 @@ $("proxyApply").addEventListener("click", async () => {
     const data = await response.json();
     const counts = data.counts || {};
     const rows = [];
-    for (const [label, key] of [["HackBar v2.9 (Pro)", "pro"], ["k3ypissr (Mod)", "mod"]]) {
+    for (const [label, key] of [["HackBar v2.9 (Pro)", "pro"], ["3xp10reX (Mod)", "mod"]]) {
       const value = counts[key] || {};
       rows.push(
         "<tr><td>" + label + "</td><td>" + (value.menus || 0) + "</td><td>" + (value.items || 0) +

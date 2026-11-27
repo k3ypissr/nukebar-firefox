@@ -25,12 +25,11 @@ The install manifest credits the lineage as:
 > Credits to Johan Adriaans and Pedro Laguna (The coder's of the original
 > Hackbar) also t.pro and Renegade18 for further modifications.
 
-### k3ypissr Mod (formerly 3xp10reX Mod)
+### HackBar Mod By 3xp10reX
 
 - Archive: `vendor/mod`
 - Original reported name: `HackBar Mod By 3xp10reX`
-- Display name in this build: `k3ypissr` (the source author is still credited
-  here and on the About page)
+- Original author: **3xp10reX** (still credited here and on the About page)
 - Role in this build: the `mod` payload pack (420 menu items across 65 menus,
   501 XUL nodes), the classic grey skin assets in `skin/`, and the Mod
   implementations of `SQL.js`, `admin.js`, `VM.js` and `Strings.js`.

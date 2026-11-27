@@ -4917,7 +4917,7 @@
 
             <toolbarbutton class="toolbarbottom" tooltiptext="Open Customize HackBar" image="chrome://hackbar/skin/icon.png" oncommand="openDialog('chrome://hackbar/content/options.xul','','chrome,titlebar,toolbar,centerscreen');"/>
         </toolbaritem>
-        <!-- k3ypissr Mod menus (merged build) -->
+        <!-- 3xp10reX Mod menus (merged build) -->
         <toolbaritem id="hackBarModMenus" flex="1">
           <hbox flex="1">
         <toolbarbutton type="menu" class="hackbar-toolbarbutton-iconic" label="SQL (Mod)">

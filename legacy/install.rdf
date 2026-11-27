@@ -7,8 +7,8 @@
     <em:version>3.0.0</em:version>
     <em:creator>K3ypissr NukeBar contributors</em:creator>
     <em:contributor>Pedro Laguna, t.pro, Renegade18, 3xp10reX, Ph.Hitachi</em:contributor>
-    <em:description>Classic k3ypissr NukeBar for Firefox 1.5 - 6.0, merging the HackBar v2.9 and Mod payload sets. Includes the full Pro menus plus the Mod SQL, admin, VM and string modules.</em:description>
-    <em:homepageURL>https://github.com/k3ypissr/nukebar-firefox</em:homepageURL>
+    <em:description>Classic HackBar Mod by 3xp10reX rebuilt as K3ypissr NukeBar for Firefox 1.5 - 6.0, merging the HackBar v2.9 and Mod payload sets. Includes the full Pro menus plus the Mod SQL, admin, VM and string modules.</em:description>
+    <em:homepageURL>https://github.com/</em:homepageURL>
     <em:iconURL>chrome://hackbar/skin/icon.png</em:iconURL>
     <em:optionsURL>chrome://hackbar/content/about.xul</em:optionsURL>
     <em:targetApplication>
